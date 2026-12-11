@@ -88,6 +88,7 @@ export function jsonLd(a: Agenda, url: string, image: string) {
       address: { '@type': 'PostalAddress', addressLocality: 'León', addressRegion: 'León', addressCountry: 'ES' },
     },
     organizer: { '@type': 'Organization', name: x.hdad },
+    ...(x.bandas.length ? { performer: x.bandas.map((name) => ({ '@type': 'MusicGroup', name })) } : {}),
     description: x.nota ?? `${x.tipo} · ${x.hdad}`,
     image: x.cartel ? new URL(x.cartel.src, url).href : image,
     url,

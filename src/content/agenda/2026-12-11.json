@@ -20,8 +20,12 @@
       "hdad": "Real Hermandad de Jesús Divino Obrero",
       "lugar": "Iglesia de Jesús Divino Obrero",
       "tipo": "Concierto",
-      "nota": "BM Dulce Nombre de Jesús Nazareno y AM Real Hermandad de Jesús Divino Obrero. A favor de Cáritas Parroquial. Donativo 2 €.",
-      "cartel": "../../assets/agenda/2026-12-11/concierto-solidario-divino-obrero.jpg"
+      "nota": "A favor de Cáritas Parroquial. Donativo 2 €.",
+      "cartel": "../../assets/agenda/2026-12-11/concierto-solidario-divino-obrero.jpg",
+      "bandas": [
+        "BM Dulce Nombre de Jesús Nazareno",
+        "AM Real Hermandad de Jesús Divino Obrero"
+      ]
     },
     {
       "d": "2026-12-12",
@@ -40,28 +44,41 @@
       "hdad": "Cofradía de la Agonía de Nuestro Señor",
       "lugar": "Iglesia de Santa Marina la Real",
       "tipo": "Concierto",
-      "nota": "AM Santo Cristo del Desenclavo y BCT Ntra. Sra. de la Soledad. Entrada solidaria: alimentos no perecederos o donativo voluntario, a beneficio de Cáritas Parroquial.",
-      "cartel": "../../assets/agenda/2026-12-11/comparte-la-navidad.jpg"
+      "nota": "Entrada solidaria: alimentos no perecederos o donativo voluntario, a beneficio de Cáritas Parroquial.",
+      "cartel": "../../assets/agenda/2026-12-11/comparte-la-navidad.jpg",
+      "bandas": [
+        "AM Santo Cristo del Desenclavo",
+        "BCT Ntra. Sra. de la Soledad"
+      ]
     },
     {
       "d": "2026-12-12",
       "h": "18:00",
       "t": "Concierto benéfico «Música por la Vida» (V edición)",
-      "hdad": "BCT Victoria, AM Gran Poder, AM Bienaventuranza y Banda Juventudes Musicales ULE",
+      "hdad": "Bandas cofrades de León",
       "lugar": "Museo Diocesano y de Semana Santa",
       "tipo": "Concierto",
       "nota": "A favor de ASFAS León (Asociación de Familiares y Amigos del Sordo). Donativo 5 €; fila 0 en el cartel.",
-      "cartel": "../../assets/agenda/2026-12-11/musica-por-la-vida.jpg"
+      "cartel": "../../assets/agenda/2026-12-11/musica-por-la-vida.jpg",
+      "bandas": [
+        "BCT Stmo. Cristo de la Victoria",
+        "AM Cristo del Gran Poder",
+        "AM Santo Cristo de la Bienaventuranza",
+        "Banda Juventudes Musicales Universidad de León"
+      ]
     },
     {
       "d": "2026-12-12",
       "h": "19:30",
       "t": "XV Concierto de Villancicos «Por una Navidad para todos»",
-      "hdad": "Banda de Música de las Siete Palabras",
+      "hdad": "Cofradía de las Siete Palabras",
       "lugar": "Iglesia de San Juan y San Pedro de Renueva",
       "tipo": "Concierto",
       "nota": "Entrada gratuita; donativo de 1 kg de alimentos no perecederos. Entrega de premios del XI Concurso Salva Silva de postales navideñas.",
-      "cartel": "../../assets/agenda/2026-12-11/villancicos-siete-palabras.jpg"
+      "cartel": "../../assets/agenda/2026-12-11/villancicos-siete-palabras.jpg",
+      "bandas": [
+        "Banda de Música de las Siete Palabras"
+      ]
     }
   ],
   "permanentes": [

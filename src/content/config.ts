@@ -11,6 +11,8 @@ const base = (image: ImageFn) => ({
   lugar: z.string(),
   tipo: z.string(),
   nota: z.string().optional(),
+  // Bandas que actúan (salen en la página y en el mensaje copiado)
+  bandas: z.array(z.string()).default([]),
   // Ruta relativa al JSON, p. ej. "../../assets/agenda/2026-11-20/cartel.jpg"
   cartel: image().optional(),
 });

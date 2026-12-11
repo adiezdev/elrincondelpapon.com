@@ -10,18 +10,27 @@
       "hdad": "Cofradía Santo Cristo del Desenclavo",
       "lugar": "Iglesia de Santa Marina la Real",
       "tipo": "Concierto",
-      "nota": "SM Santo Cristo del Desenclavo, BM Dulce Nombre de Jesús Nazareno y AM Cristo del Gran Poder. A favor de Cáritas parroquial. Entrada 3 €, a la venta desde una hora antes.",
-      "cartel": "../../assets/agenda/2026-11-20/acordes-de-pasion.jpg"
+      "nota": "A favor de Cáritas parroquial. Entrada 3 €, a la venta desde una hora antes.",
+      "cartel": "../../assets/agenda/2026-11-20/acordes-de-pasion.jpg",
+      "bandas": [
+        "SM Santo Cristo del Desenclavo",
+        "BM Dulce Nombre de Jesús Nazareno",
+        "AM Cristo del Gran Poder"
+      ]
     },
     {
       "d": "2026-11-20",
       "h": "20:30",
       "t": "Concierto benéfico de Santa Cecilia",
-      "hdad": "BCT Ntra. Sra. de la Soledad y AM Santo Cristo de la Bienaventuranza",
+      "hdad": "Cofradía Santo Cristo de la Bienaventuranza y Hermanos Maristas",
       "lugar": "Capilla del Colegio Marista San José",
       "tipo": "Concierto",
       "nota": "Con la actuación de María de León y Sanabria. A favor de SED. Donativo 3 €.",
-      "cartel": "../../assets/agenda/2026-11-20/concierto-soledad-bienaventuranza.jpg"
+      "cartel": "../../assets/agenda/2026-11-20/concierto-soledad-bienaventuranza.jpg",
+      "bandas": [
+        "BCT Ntra. Sra. de la Soledad",
+        "AM Santo Cristo de la Bienaventuranza"
+      ]
     },
     {
       "d": "2026-11-21",
@@ -47,10 +56,13 @@
       "d": "2026-11-21",
       "h": "19:30",
       "t": "XXIV Concierto de Santa Cecilia",
-      "hdad": "Banda de Música de las Siete Palabras",
+      "hdad": "Cofradía de las Siete Palabras",
       "lugar": "Iglesia de San Juan y San Pedro de Renueva",
       "tipo": "Concierto",
-      "cartel": "../../assets/agenda/2026-11-20/concierto-siete-palabras.jpg"
+      "cartel": "../../assets/agenda/2026-11-20/concierto-siete-palabras.jpg",
+      "bandas": [
+        "Banda de Música de las Siete Palabras"
+      ]
     },
     {
       "d": "2026-11-21",
@@ -59,17 +71,23 @@
       "hdad": "BCT Stmo. Cristo de la Victoria",
       "lugar": "Iglesia de Santa Marina la Real",
       "tipo": "Concierto",
-      "cartel": "../../assets/agenda/2026-11-20/concierto-victoria.jpg"
+      "cartel": "../../assets/agenda/2026-11-20/concierto-victoria.jpg",
+      "bandas": [
+        "BCT Stmo. Cristo de la Victoria"
+      ]
     },
     {
       "d": "2026-11-22",
       "h": "18:30",
       "t": "Concierto de Santa Cecilia",
-      "hdad": "Banda de Música Reino de León",
+      "hdad": "Cofradía del Stmo. Cristo de la Expiración y del Silencio y Pía Unión de San Antonio de Padua",
       "lugar": "Teatro San Francisco",
       "tipo": "Concierto",
-      "nota": "Organizan Cofradía del Stmo. Cristo de la Expiración y del Silencio y Pía Unión de San Antonio de Padua. Entradas en taquilla desde las 17:30 con donativo voluntario. Máximo 2 por persona.",
-      "cartel": "../../assets/agenda/2026-11-20/concierto-reino-de-leon.jpg"
+      "nota": "Entradas en taquilla desde las 17:30 con donativo voluntario. Máximo 2 por persona.",
+      "cartel": "../../assets/agenda/2026-11-20/concierto-reino-de-leon.jpg",
+      "bandas": [
+        "Banda de Música Reino de León"
+      ]
     }
   ],
   "permanentes": [

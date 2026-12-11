@@ -44,7 +44,7 @@ const enlace = shareUrl.replace(/^https?:\/\//, '');
     const delDia = ordenados.filter((a) => a.d === d);
     const mensaje =
       `📅 ${nombreDia(d).toUpperCase()}\n\n` +
-      (delDia.length ? delDia.map((a) => `${a.h} · ${a.t} · ${a.hdad} · ${a.lugar}`).join('\n') : 'Sin actos con hora.') +
+      (delDia.length ? delDia.map((a) => `${a.h} · ${a.t} · ${a.hdad} · ${a.lugar}` + (a.bandas.length ? `\n   🎺 ${a.bandas.join(', ')}` : '')).join('\n') : 'Sin actos con hora.') +
       (permanentes.length ? `\n\nTodo el finde:\n` + permanentes.map((p) => `${p.t} · ${p.lugar}`).join('\n') : '') +
       `\n\n👉 Agenda completa: ${enlace}`;
     return (
@@ -79,7 +79,7 @@ const enlace = shareUrl.replace(/^https?:\/\//, '');
         {delDia.length === 0 && <p class="py-6 text-[#979797]">Hoy no hay actos con hora; mira lo que está abierto todos los días.</p>}
         <ol class="mt-2">
           {delDia.map((a) => (
-            <li class="ev grid grid-cols-[64px_minmax(0,1fr)] gap-3 border-b border-[#404040] py-4" data-h={a.h} data-text={[a.t, a.hdad, a.lugar, a.tipo, a.nota].join(' ').toLowerCase()}>
+            <li class="ev grid grid-cols-[64px_minmax(0,1fr)] gap-3 border-b border-[#404040] py-4" data-h={a.h} data-text={[a.t, a.hdad, a.lugar, a.tipo, a.nota, ...a.bandas].join(' ').toLowerCase()}>
               <time datetime={`${a.d}T${a.h}`} class="whitespace-nowrap text-2xl font-bold leading-none text-[rgb(224,204,250)]">{a.h}</time>
               <div>
                 <h3 class="text-lg font-semibold leading-snug">
@@ -89,6 +89,7 @@ const enlace = shareUrl.replace(/^https?:\/\//, '');
                 <p class="mt-0.5 text-[#979797]">
                   {a.hdad} · <a class="underline hover:text-white" href={maps(a.lugar)} target="_blank" rel="noopener">{a.lugar}</a>
                 </p>
+                {a.bandas.length > 0 && <p class="mt-1 text-sm"><span class="font-semibold text-[rgb(224,204,250)]">Actúan:</span> {a.bandas.join(' · ')}</p>}
                 {a.nota && <p class="mt-1 text-sm">{a.nota}</p>}
                 {a.cartel && (
                   <a href={a.cartel.src} target="_blank" rel="noopener" class="mt-3 block max-w-xs" aria-label={`Ver cartel completo: ${a.t}`}>
