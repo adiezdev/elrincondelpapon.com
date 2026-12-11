@@ -4,16 +4,6 @@
   "hasta": "2026-12-13",
   "actos": [
     {
-      "d": "2026-12-11",
-      "h": "18:15",
-      "t": "Semana Solidaria: recogida de aportaciones",
-      "hdad": "Real Hermandad de Jesús Divino Obrero y Cáritas Parroquial",
-      "lugar": "Pórtico de la Iglesia de Jesús Divino Obrero",
-      "tipo": "Solidario",
-      "nota": "De 18:15 a 19:15. Recogida de aportaciones económicas; la cuenta para donaciones está en el cartel.",
-      "cartel": "../../assets/agenda/2026-12-11/semana-solidaria-divino-obrero.jpg"
-    },
-    {
       "d": "2026-12-12",
       "h": "10:00",
       "t": "Talleres «Navidad con Las Marías»",
@@ -35,16 +25,6 @@
     },
     {
       "d": "2026-12-12",
-      "h": "18:15",
-      "t": "Semana Solidaria: recogida de aportaciones",
-      "hdad": "Real Hermandad de Jesús Divino Obrero y Cáritas Parroquial",
-      "lugar": "Pórtico de la Iglesia de Jesús Divino Obrero",
-      "tipo": "Solidario",
-      "nota": "De 18:15 a 19:15.",
-      "cartel": "../../assets/agenda/2026-12-11/semana-solidaria-divino-obrero.jpg"
-    },
-    {
-      "d": "2026-12-12",
       "h": "20:00",
       "t": "Solemne Eucaristía de Preparación de la Navidad",
       "hdad": "Hermandad Sacramental de Santa Marta y de la Sagrada Cena",
@@ -62,15 +42,15 @@
       "tipo": "Concierto",
       "nota": "AM Santo Cristo del Desenclavo y BCT Ntra. Sra. de la Soledad. Entrada solidaria: alimentos no perecederos o donativo voluntario, a beneficio de Cáritas Parroquial.",
       "cartel": "../../assets/agenda/2026-12-11/comparte-la-navidad.jpg"
-    },
+    }
+  ],
+  "permanentes": [
     {
-      "d": "2026-12-13",
-      "h": "12:00",
       "t": "Semana Solidaria: recogida de aportaciones",
       "hdad": "Real Hermandad de Jesús Divino Obrero y Cáritas Parroquial",
       "lugar": "Pórtico de la Iglesia de Jesús Divino Obrero",
       "tipo": "Solidario",
-      "nota": "De 12:00 a 13:00. Último día.",
+      "nota": "Viernes 11 y sábado 12 de 18:15 a 19:15; domingo 13 de 12:00 a 13:00. La cuenta para donaciones está en el cartel.",
       "cartel": "../../assets/agenda/2026-12-11/semana-solidaria-divino-obrero.jpg"
     }
   ]
