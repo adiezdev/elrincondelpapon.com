@@ -37,7 +37,13 @@ export function rangoCorto(desde: string, hasta: string) {
   return `${+d1} ${mes(desde)} – ${+d2} ${mes(hasta)} ${y2}`;
 }
 
-export const dias = (a: Agenda) => [...new Set(a.data.actos.map((x) => x.d))].sort();
+/** Todos los días entre desde y hasta (aunque alguno no tenga actos con hora) */
+export function dias(a: Agenda) {
+  const out: string[] = [];
+  for (let t = Date.parse(a.data.desde + 'T12:00:00Z'); t <= Date.parse(a.data.hasta + 'T12:00:00Z'); t += 864e5)
+    out.push(new Date(t).toISOString().slice(0, 10));
+  return out;
+}
 
 export const actosOrdenados = (a: Agenda) =>
   [...a.data.actos].sort((x, y) => (x.d + x.h).localeCompare(y.d + y.h));

@@ -44,7 +44,7 @@ const enlace = shareUrl.replace(/^https?:\/\//, '');
     const delDia = ordenados.filter((a) => a.d === d);
     const mensaje =
       `📅 ${nombreDia(d).toUpperCase()}\n\n` +
-      delDia.map((a) => `${a.h} · ${a.t} · ${a.hdad} · ${a.lugar}`).join('\n') +
+      (delDia.length ? delDia.map((a) => `${a.h} · ${a.t} · ${a.hdad} · ${a.lugar}`).join('\n') : 'Sin actos con hora.') +
       (permanentes.length ? `\n\nTodo el finde:\n` + permanentes.map((p) => `${p.t} · ${p.lugar}`).join('\n') : '') +
       `\n\n👉 Agenda completa: ${enlace}`;
     return (
@@ -76,6 +76,7 @@ const enlace = shareUrl.replace(/^https?:\/\//, '');
           </div>
         )}
 
+        {delDia.length === 0 && <p class="py-6 text-[#979797]">Hoy no hay actos con hora; mira lo que está abierto todos los días.</p>}
         <ol class="mt-2">
           {delDia.map((a) => (
             <li class="ev grid grid-cols-[64px_minmax(0,1fr)] gap-3 border-b border-[#404040] py-4" data-h={a.h} data-text={[a.t, a.hdad, a.lugar, a.tipo, a.nota].join(' ').toLowerCase()}>

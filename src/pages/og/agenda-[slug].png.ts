@@ -30,6 +30,7 @@ export const GET: APIRoute = async ({ props }) => {
   const ordenados = actosOrdenados(agenda);
   const listaDias = dias(agenda);
 
+  const corta = (t: string) => (t.length > 34 ? t.slice(0, 33).trimEnd() + '…' : t);
   const filaDia = (d: string) => {
     const actos = ordenados.filter((a) => a.d === d);
     const primero = actos[0];
@@ -38,10 +39,12 @@ export const GET: APIRoute = async ({ props }) => {
       { flexDirection: 'column', padding: '18px 0', borderTop: '1px solid #404040' },
       h('div', { justifyContent: 'space-between', alignItems: 'baseline' },
         h('div', { fontSize: 34, fontWeight: 800, color: '#fff' }, nombreDia(d)),
-        h('div', { fontSize: 26, color: LILA }, `${actos.length} ${actos.length === 1 ? 'acto' : 'actos'}`),
+        h('div', { fontSize: 26, color: LILA }, actos.length ? `${actos.length} ${actos.length === 1 ? 'acto' : 'actos'}` : 'todo el día'),
       ),
       h('div', { fontSize: 24, color: GRIS, marginTop: 6 },
-        `${primero.h} · ${primero.t.length > 34 ? primero.t.slice(0, 33).trimEnd() + '…' : primero.t}`),
+        primero
+          ? `${primero.h} · ${corta(primero.t)}`
+          : corta(agenda.data.permanentes[0]?.t ?? 'Sin actos con hora')),
     );
   };
 
