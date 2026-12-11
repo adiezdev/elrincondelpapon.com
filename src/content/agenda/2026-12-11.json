@@ -42,6 +42,26 @@
       "tipo": "Concierto",
       "nota": "AM Santo Cristo del Desenclavo y BCT Ntra. Sra. de la Soledad. Entrada solidaria: alimentos no perecederos o donativo voluntario, a beneficio de Cáritas Parroquial.",
       "cartel": "../../assets/agenda/2026-12-11/comparte-la-navidad.jpg"
+    },
+    {
+      "d": "2026-12-12",
+      "h": "18:00",
+      "t": "Concierto benéfico «Música por la Vida» (V edición)",
+      "hdad": "BCT Victoria, AM Gran Poder, AM Bienaventuranza y Banda Juventudes Musicales ULE",
+      "lugar": "Museo Diocesano y de Semana Santa",
+      "tipo": "Concierto",
+      "nota": "A favor de ASFAS León (Asociación de Familiares y Amigos del Sordo). Donativo 5 €; fila 0 en el cartel.",
+      "cartel": "../../assets/agenda/2026-12-11/musica-por-la-vida.jpg"
+    },
+    {
+      "d": "2026-12-12",
+      "h": "19:30",
+      "t": "XV Concierto de Villancicos «Por una Navidad para todos»",
+      "hdad": "Banda de Música de las Siete Palabras",
+      "lugar": "Iglesia de San Juan y San Pedro de Renueva",
+      "tipo": "Concierto",
+      "nota": "Entrada gratuita; donativo de 1 kg de alimentos no perecederos. Entrega de premios del XI Concurso Salva Silva de postales navideñas.",
+      "cartel": "../../assets/agenda/2026-12-11/villancicos-siete-palabras.jpg"
     }
   ],
   "permanentes": [
