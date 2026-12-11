@@ -1,0 +1,77 @@
+{
+  "titulo": "Agenda cofrade del fin de semana",
+  "desde": "2026-12-11",
+  "hasta": "2026-12-13",
+  "actos": [
+    {
+      "d": "2026-12-11",
+      "h": "18:15",
+      "t": "Semana Solidaria: recogida de aportaciones",
+      "hdad": "Real Hermandad de Jesús Divino Obrero y Cáritas Parroquial",
+      "lugar": "Pórtico de la Iglesia de Jesús Divino Obrero",
+      "tipo": "Solidario",
+      "nota": "De 18:15 a 19:15. Recogida de aportaciones económicas; la cuenta para donaciones está en el cartel.",
+      "cartel": "../../assets/agenda/2026-12-11/semana-solidaria-divino-obrero.jpg"
+    },
+    {
+      "d": "2026-12-12",
+      "h": "10:00",
+      "t": "Talleres «Navidad con Las Marías»",
+      "hdad": "Grupo Joven MDN",
+      "lugar": "Salones parroquiales de San Martín",
+      "tipo": "Taller",
+      "nota": "De 10:00 a 14:00.",
+      "cartel": "../../assets/agenda/2026-12-11/talleres-las-marias.jpg"
+    },
+    {
+      "d": "2026-12-12",
+      "h": "17:00",
+      "t": "Concierto Solidario",
+      "hdad": "Real Hermandad de Jesús Divino Obrero",
+      "lugar": "Iglesia de Jesús Divino Obrero",
+      "tipo": "Concierto",
+      "nota": "BM Dulce Nombre de Jesús Nazareno y AM Real Hermandad de Jesús Divino Obrero. A favor de Cáritas Parroquial. Donativo 2 €.",
+      "cartel": "../../assets/agenda/2026-12-11/concierto-solidario-divino-obrero.jpg"
+    },
+    {
+      "d": "2026-12-12",
+      "h": "18:15",
+      "t": "Semana Solidaria: recogida de aportaciones",
+      "hdad": "Real Hermandad de Jesús Divino Obrero y Cáritas Parroquial",
+      "lugar": "Pórtico de la Iglesia de Jesús Divino Obrero",
+      "tipo": "Solidario",
+      "nota": "De 18:15 a 19:15.",
+      "cartel": "../../assets/agenda/2026-12-11/semana-solidaria-divino-obrero.jpg"
+    },
+    {
+      "d": "2026-12-12",
+      "h": "20:00",
+      "t": "Solemne Eucaristía de Preparación de la Navidad",
+      "hdad": "Hermandad Sacramental de Santa Marta y de la Sagrada Cena",
+      "lugar": "Iglesia de San Marcelo",
+      "tipo": "Culto",
+      "nota": "Presidida por el consiliario, D. Félix Díez Alonso.",
+      "cartel": "../../assets/agenda/2026-12-11/eucaristia-santa-marta.jpg"
+    },
+    {
+      "d": "2026-12-12",
+      "h": "20:15",
+      "t": "Concierto solidario «Comparte la Navidad» (X edición)",
+      "hdad": "Cofradía de la Agonía de Nuestro Señor",
+      "lugar": "Iglesia de Santa Marina la Real",
+      "tipo": "Concierto",
+      "nota": "AM Santo Cristo del Desenclavo y BCT Ntra. Sra. de la Soledad. Entrada solidaria: alimentos no perecederos o donativo voluntario, a beneficio de Cáritas Parroquial.",
+      "cartel": "../../assets/agenda/2026-12-11/comparte-la-navidad.jpg"
+    },
+    {
+      "d": "2026-12-13",
+      "h": "12:00",
+      "t": "Semana Solidaria: recogida de aportaciones",
+      "hdad": "Real Hermandad de Jesús Divino Obrero y Cáritas Parroquial",
+      "lugar": "Pórtico de la Iglesia de Jesús Divino Obrero",
+      "tipo": "Solidario",
+      "nota": "De 12:00 a 13:00. Último día.",
+      "cartel": "../../assets/agenda/2026-12-11/semana-solidaria-divino-obrero.jpg"
+    }
+  ]
+}
