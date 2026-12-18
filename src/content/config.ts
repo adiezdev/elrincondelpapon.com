@@ -26,7 +26,8 @@ const agenda = defineCollection({
     descripcion: z.string().max(200).optional(),
     desde: fecha,
     hasta: fecha,
-    actos: z.array(z.object({ d: fecha, h: hora, ...base(image) })).min(1),
+    // h es opcional: si el cartel no da hora, pon 'cuando' (p. ej. "Por la mañana")
+    actos: z.array(z.object({ d: fecha, h: hora.optional(), cuando: z.string().optional(), ...base(image) })).min(1),
     // Lo que está abierto todos los días (belenes, exposiciones...)
     permanentes: z.array(z.object(base(image))).default([]),
   }),

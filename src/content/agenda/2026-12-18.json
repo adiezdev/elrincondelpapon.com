@@ -1,0 +1,97 @@
+{
+  "titulo": "Agenda cofrade de Navidad",
+  "desde": "2026-12-18",
+  "hasta": "2026-12-23",
+  "actos": [
+    {
+      "d": "2026-12-18",
+      "h": "20:00",
+      "t": "Santa Misa según el Rito Mozárabe",
+      "hdad": "Cofradía de Ntro. Padre Jesús Sacramentado y María Stma. de la Piedad",
+      "lugar": "Basílica de San Isidoro",
+      "tipo": "Culto",
+      "nota": "Onomástica de Nuestra Señora de la Esperanza.",
+      "cartel": "../../assets/agenda/2026-12-18/esperanza-san-isidoro.jpg"
+    },
+    {
+      "d": "2026-12-19",
+      "h": "10:00",
+      "t": "Solemne Besamanos a Nuestra Señora de la Esperanza",
+      "hdad": "Cofradía de Ntro. Padre Jesús Sacramentado y María Stma. de la Piedad",
+      "lugar": "Basílica de San Isidoro",
+      "tipo": "Besamanos",
+      "nota": "Desde las 10:00 hasta el final de la Eucaristía.",
+      "cartel": "../../assets/agenda/2026-12-18/esperanza-san-isidoro.jpg"
+    },
+    {
+      "d": "2026-12-19",
+      "h": "12:00",
+      "t": "Misa por el 75º aniversario del Cristo Yacente y besapiés",
+      "hdad": "Real Cofradía de Minerva y Vera Cruz",
+      "lugar": "Monasterio de Santa María de Carbajal",
+      "tipo": "Culto",
+      "nota": "Santa Misa conmemorativa (1951-2026) y, al terminar, solemne besapiés del Cristo Yacente del Santo Sepulcro.",
+      "cartel": "../../assets/agenda/2026-12-18/yacente-75-aniversario.jpg"
+    },
+    {
+      "d": "2026-12-19",
+      "h": "12:00",
+      "t": "Pasacalles solidario",
+      "hdad": "Cofradía Santo Cristo del Perdón",
+      "lugar": "Supermercado Familia, calle Velasquita",
+      "tipo": "Pasacalles",
+      "bandas": [
+        "Banda de la Escuela de Música del Santo Cristo del Perdón"
+      ],
+      "nota": "Recogida de alimentos a beneficio de ASLECA (Asociación Leonesa de Caridad).",
+      "cartel": "../../assets/agenda/2026-12-18/pasacalles-perdon.jpg"
+    },
+    {
+      "d": "2026-12-19",
+      "h": "20:00",
+      "t": "Una Navidad de cuento",
+      "hdad": "Cofradía Santo Cristo de la Bienaventuranza",
+      "lugar": "Iglesia de San Claudio",
+      "tipo": "Concierto",
+      "bandas": [
+        "AM Santo Cristo de la Bienaventuranza"
+      ],
+      "nota": "Concierto, visita del Paje Real con entrega de cartas a los Reyes Magos, ganadores del concurso de postales y chocolatada en las Conferencias de San Vicente de Paúl. Recogida de alimentos y juguetes en buen estado.",
+      "cartel": "../../assets/agenda/2026-12-18/navidad-de-cuento.jpg"
+    },
+    {
+      "d": "2026-12-20",
+      "h": "11:00",
+      "t": "Recogida de alimentos",
+      "hdad": "Real Cofradía de Minerva y Vera Cruz",
+      "lugar": "Barrio de San Martín",
+      "tipo": "Solidario",
+      "nota": "El cartel pone «11:00 P.M.».",
+      "cartel": "../../assets/agenda/2026-12-18/recogida-alimentos-minerva.jpg"
+    },
+    {
+      "d": "2026-12-21",
+      "h": "20:00",
+      "t": "Concierto «Un cuento por Navidad»",
+      "hdad": "Cofradía del Stmo. Cristo de la Expiración y del Silencio y Pía Unión de San Antonio de Padua",
+      "lugar": "Teatro San Francisco",
+      "tipo": "Concierto",
+      "bandas": [
+        "Banda de Música Reino de León"
+      ],
+      "nota": "Entrada: donativo 3 €.",
+      "cartel": "../../assets/agenda/2026-12-18/cuento-por-navidad.jpg"
+    },
+    {
+      "d": "2026-12-23",
+      "cuando": "Por la mañana",
+      "t": "Ruta de Belenes por la ciudad de León",
+      "hdad": "Cofradía Santo Sepulcro – Esperanza de la Vida",
+      "lugar": "Recorrido por belenes de la ciudad",
+      "tipo": "Ruta",
+      "nota": "Inscripción previa con la junta directiva, por Instagram o por correo de la cofradía. Gratis para hermanos menores de 16 años; el resto paga la entrada de algún nacimiento (unos 2 €).",
+      "cartel": "../../assets/agenda/2026-12-18/ruta-belenes.jpg"
+    }
+  ],
+  "permanentes": []
+}

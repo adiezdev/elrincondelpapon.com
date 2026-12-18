@@ -9,6 +9,8 @@ Cada agenda es un JSON en `src/content/agenda/`. El nombre del archivo es su URL
 - La imagen de previsualización (`/og/agenda-<nombre>.png`, 1200x630) se genera sola en el build.
 - El esquema está en `src/content/config.ts`: si falta un campo o una fecha/hora está mal, el build falla.
 
+Hora: `h` es opcional. Si el cartel no da hora, usa `"cuando": "Por la mañana"`. Los días sin actos no salen (salvo que haya actos en «permanentes»).
+
 Bandas: en cada acto, `"bandas": ["BCT ...", "AM ..."]`. Salen en la página («Actúan:») y en el mensaje copiado.
 
 Carteles: guarda la imagen en `src/assets/agenda/<nombre-agenda>/` y pon en el acto `"cartel": "../../assets/agenda/<nombre-agenda>/archivo.jpg"`. Astro la optimiza a WebP sola.

@@ -37,16 +37,22 @@ export function rangoCorto(desde: string, hasta: string) {
   return `${+d1} ${mes(desde)} – ${+d2} ${mes(hasta)} ${y2}`;
 }
 
-/** Todos los días entre desde y hasta (aunque alguno no tenga actos con hora) */
+/** Días entre desde y hasta. Si hay actos de «todos los días» salen todos; si no, solo los días con actos */
 export function dias(a: Agenda) {
   const out: string[] = [];
-  for (let t = Date.parse(a.data.desde + 'T12:00:00Z'); t <= Date.parse(a.data.hasta + 'T12:00:00Z'); t += 864e5)
-    out.push(new Date(t).toISOString().slice(0, 10));
+  const conActos = new Set(a.data.actos.map((x) => x.d));
+  for (let t = Date.parse(a.data.desde + 'T12:00:00Z'); t <= Date.parse(a.data.hasta + 'T12:00:00Z'); t += 864e5) {
+    const d = new Date(t).toISOString().slice(0, 10);
+    if (a.data.permanentes.length || conActos.has(d)) out.push(d);
+  }
   return out;
 }
 
+/** Hora para mostrar: "20:00" o el texto de 'cuando' */
+export const horaTexto = (x: { h?: string; cuando?: string }) => x.h ?? x.cuando ?? 'Todo el día';
+
 export const actosOrdenados = (a: Agenda) =>
-  [...a.data.actos].sort((x, y) => (x.d + x.h).localeCompare(y.d + y.h));
+  [...a.data.actos].sort((x, y) => (x.d + (x.h ?? '00:00')).localeCompare(y.d + (y.h ?? '00:00')));
 
 export const titlePage = (a: Agenda) =>
   `Agenda cofrade de León · ${rangoCorto(a.data.desde, a.data.hasta)} | El Rincón del Papón`;
@@ -79,7 +85,7 @@ export function jsonLd(a: Agenda, url: string, image: string) {
     '@context': 'https://schema.org',
     '@type': 'Event',
     name: x.t,
-    startDate: `${x.d}T${x.h}:00${offset(x.d)}`,
+    startDate: x.h ? `${x.d}T${x.h}:00${offset(x.d)}` : x.d,
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: {
